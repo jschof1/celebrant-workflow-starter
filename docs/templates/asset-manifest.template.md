@@ -17,7 +17,7 @@ Use this as the traceable record for every logo, generated background, stock cli
 
 ## Still Backgrounds
 
-| Route and section | Visitor purpose | Source and asset path | Crop/overlay | Rights and reviewer status |
+| Route and section | Visitor purpose | Source and asset path | Crop/overlay | Use basis/licence and reviewer status |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
@@ -29,6 +29,7 @@ Use this as the traceable record for every logo, generated background, stock cli
 
 ## Rights and Quality Check
 
+- Client-supplied website imagery is recorded as `client-supplied for website` and is not blocked solely by missing standalone rights wording.
 - Any recognisable people, logos, trade marks, or third-party permissions checked:
 - Contrast and readable-text treatment checked:
 - Signature moments remain distinctive without becoming decorative noise:

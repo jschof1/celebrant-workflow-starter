@@ -22,7 +22,7 @@ List the evidence needed to judge each round:
 ## Boundaries
 
 - local edits, renders, and tests only
-- no invented facts, prices, testimonials, image rights, or provider state
+- no invented facts, prices, testimonials, third-party image rights, or provider state; client-supplied website imagery is not excluded solely for missing standalone rights wording
 - no deployment, DNS/email change, upload, publication, message, purchase, or credential use without exact approval
 - maximum rounds, time, and model/tool budget:
 - escalation conditions:

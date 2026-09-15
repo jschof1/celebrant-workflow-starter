@@ -20,7 +20,7 @@ Use this as the canonical version of the client's supplied facts and copy.
 - Fonts:
 - Logo status: supplied and approved / supplied but unusable / needs Codex Imagen concepts
 - Existing collateral:
-- Visual assets and usage rights:
+- Visual assets, source/use basis, and any explicit restrictions (client-supplied website imagery is usable without a separate rights statement):
 - Background preferences or exclusions:
 - Video-background preference or exclusion:
 

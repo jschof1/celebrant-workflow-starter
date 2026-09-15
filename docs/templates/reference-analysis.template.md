@@ -32,7 +32,7 @@ Review:
 - collateral pieces
 - service imagery
 - palette clues
-- asset rights, crop quality, and whether client material can support background-led design
+- asset source/use basis, explicit restrictions, crop quality, and whether client material can support background-led design; do not treat missing standalone rights wording as a blocker for client-supplied website imagery
 - whether a Codex Imagen logo or generated background is needed
 - useful Pixabay video themes, excluding clips with rights or tone concerns
 

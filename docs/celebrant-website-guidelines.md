@@ -42,6 +42,7 @@ Most celebrant sites should include these pages:
 - Avoid priests on celebrant websites.
 - Avoid risky licensed stock.
 - Prefer client-supplied assets when they are usable.
+- Treat imagery deliberately supplied in the client’s website intake as authorised for that website. Record it as client-supplied and use it when suitable; do not exclude it merely because there is no separate written rights statement. Escalate only a concrete restriction, source/licence conflict, or specific privacy concern.
 - Use thoughtful fallback imagery where needed, such as florals, skies, landscapes, candlelight, water, pathways, textures, and symbolic ceremony details.
 - Avoid generic stock-photo clichés and avoid AI people unless they are clearly acceptable.
 - Unless a final client logo is supplied, use Codex Imagen for logo concepts and obtain reviewer approval before treating one as final.

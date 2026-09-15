@@ -25,7 +25,7 @@ Look for:
 - design preferences
 - reference websites
 - logos and portraits
-- asset permissions or restrictions
+- any explicit asset permissions or restrictions; client-supplied website imagery remains usable when no separate rights wording is provided
 - background and video preferences
 - desired contact mailbox and form locations
 
