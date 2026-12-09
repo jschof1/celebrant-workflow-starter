@@ -6,6 +6,13 @@ The workflow is docs-first.
 
 Do not treat the website code as the source of truth until the docs layer is in place.
 
+## Hard stop before any website code (Jack, 9 December 2026)
+
+- Build only through `apc-new-website` (`~/.agents/skills/apc-new-website/SKILL.md`). If another agent handed you this job and its brief did not name that skill, stop and read it before doing anything.
+- Write no site code (not a draft, not a review build, not on a temporary address) until `docs/client-brief.md` records the brief gate as passed with its date and evidence. Overnight, scheduled and delegated runs never pass the gate and build in the same run.
+- The domain step comes first. If it cannot be done yet, record it as the blocker; never publish on a workers.dev or pages.dev address instead.
+- Claude (Opus) designs and builds the site. Gemini 4 Neon writes all the copy and hands it over in `docs/`. Codex is the visual critic.
+
 ## Start Here
 
 When entering this repo, read these files first:
